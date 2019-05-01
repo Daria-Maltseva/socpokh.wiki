@@ -176,6 +176,52 @@ Operations - Network + Partition - Extract ....
 Draw 
 
 ### Strong components 
+Minimum size [2]   
+```
+==============================================================================
+25. Strong Components of N11 [>=2] (818, comp.=3)
+==============================================================================
+Dimension: 818
+The lowest value:  0
+The highest value: 3
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0       376   45.9658       376   45.9658 German Safonov
+         1       437   53.4230       813   99.3888 Дмитрий Фролов
+         2         3    0.3667       816   99.7555 Tatyana Drozdova
+         3         2    0.2445       818  100.0000 Kristina Popova
+ ----------------------------------------------------------------
+       Sum       818  100.0000
+```
+Read about strong components in networks and interprete these results
+
+### Weak components 
+Minimum size [2]
+```
+==============================================================================
+27. Weak Components of N11 [>=2] (818, comp.=1)
+==============================================================================
+Dimension: 818
+The lowest value:  0
+The highest value: 1
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         0        34    4.1565        34    4.1565 Мариям Бельдеубаева
+         1       784   95.8435       818  100.0000 Дмитрий Фролов
+ ----------------------------------------------------------------
+       Sum       818  100.0000
+```
+
+### k-Cores 
+Partition - k-Cores - Input \ Output    
+I do not actually understand the results...
+
 
 
 
