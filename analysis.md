@@ -1,2 +1,2 @@
-[Comments|comments]]     
+[[Comments|comments]]     
 [[Likes|Likes]]
