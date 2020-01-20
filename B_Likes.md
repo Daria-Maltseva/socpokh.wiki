@@ -99,7 +99,7 @@ The example data worked well. Then we decided to use our data:
 n1 <-loadnetwork2("emo_new_79.net",useSparseMatrix = NULL, minN = 50) 
 clu1 <- loadvector("partition1_79.clu")
 ```
-We used 'n1' for all the codes, it worked. But our aim was to use the information from the 'clu1' as defined clusters in the network 'n1'. We managed to produce the picture of matrix with the blue lines marking clusters. 
+We used 'n1' for all the codes, it worked. But our aim was to use the information from the 'clu1' as defined clusters in the network 'n1'. We managed to produce the picture of matrix with the blue lines marking clusters, using the following: 
 ```
 plot.mat(x = n1,
          clu = clu1,
