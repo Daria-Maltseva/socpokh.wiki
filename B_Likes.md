@@ -111,6 +111,7 @@ plot.mat(x = n1,
          print.x.axis.val = FALSE, 
          print.y.axis.val = TRUE)
 ```
+Matrix01![Matrix01](https://github.com/Daria-Maltseva/socpokh/blob/master/Matrix01.jpeg)
 But this is not what we really need. We need to somehow attach the information on clusters to our networks. But we did not manage to do it. 
 We tried to use the links that Marjan gave us. 
 
