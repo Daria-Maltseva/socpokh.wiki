@@ -115,6 +115,9 @@ Matrix01![Matrix01](https://github.com/Daria-Maltseva/socpokh/blob/master/Matrix
 But this is not what we really need. We need to somehow attach the information on clusters to our networks. But we did not manage to do it. 
 We tried to use the links that Marjan gave us. 
 
+Picture from Marjan 
+![Marjan](https://github.com/Daria-Maltseva/socpokh/blob/master/photo_2019-12-12_14-06-43.jpg)
+
 ## Package 'bipartite' - 'plotweb'
 The pakcage that Marjan used in his visualizations.    
 ! We did not understand how to add the data for different time points. Even though we tried with the network for T1 and it worked (but there was no sense). We need to create file with all 4 periods, but we do not know how.)
