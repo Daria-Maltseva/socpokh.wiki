@@ -147,6 +147,6 @@ alluvial_wide( data = data2
                , bin_labels = c("1", "2", "3", "4") #names of the groups 
                , fill_by = 'values' )
 ```
-We got the picture 'Plot01'
+We got the picture 'Plot01'![Plot01](https://github.com/Daria-Maltseva/socpokh/blob/master/Rplot01.png)
 
 
